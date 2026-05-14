@@ -4,10 +4,10 @@ A beginner-friendly Python notebook that teaches data analysis and builds a simp
 
 ## What You Will Learn
 
-- **pandas** — loading, cleaning, and exploring tabular data
-- **numpy** — numerical operations and data transformation
-- **matplotlib & seaborn** — data visualization (histograms, bar charts, scatter plots, heatmaps)
-- **scikit-learn** — building a content-based movie recommender with TF-IDF and cosine similarity
+- **pandas** : loading, cleaning, and exploring tabular data
+- **numpy** : numerical operations and data transformation
+- **matplotlib & seaborn** : data visualization (histograms, bar charts, scatter plots, heatmaps)
+- **scikit-learn** : building a content-based movie recommender with TF-IDF and cosine similarity
 
 ## Dataset
 
